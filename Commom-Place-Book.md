@@ -12,7 +12,7 @@ Welcome to the reMark wiki!
 ## Meeting Notes
 
 ##Thoughts | Notes
-[Learning GITHUB](https://docs.github.com/en/get-started/start-your-journey/what-is-github)
+- [Learning GITHUB](https://docs.github.com/en/get-started/start-your-journey/what-is-github)
 
 
 
